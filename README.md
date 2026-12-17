@@ -17,7 +17,7 @@ The analysis also includes data inspection, preprocessing, outlier filtering, fe
 - **Original records:** 13,912
 - **Original columns:** 14
 - **Rows removed by the notebook's IQR filter:** 406
-- **Dataset file:** `data/football_cleaned.csv`
+- **Dataset file:** `football_cleaned.csv`
 
 The notebook removes the columns `Winner`, `winner`, `date`, `city`, and `country`, then filters rows using the upper IQR limit for `total_goals`.
 
@@ -48,8 +48,7 @@ Uses `home_score`, `away_score`, and `year`, applies standardization, examines i
 
 ```text
 Football-Match-Analysis/
-├── data/
-│   └── football_cleaned.csv
+├──  football_cleaned.csv
 ├── PraticalDataMining.ipynb
 ├── README.md
 ├── requirements.txt
@@ -110,7 +109,7 @@ Football-Match-Analysis/
 
 ## Notes
 
-- Run the notebook from the repository root so the relative dataset path `data/football_cleaned.csv` resolves correctly.
+- Run the notebook from the repository root so the relative dataset path `football_cleaned.csv` resolves correctly.
 - The notebook's recorded outputs are included as a reference; rerunning cells may produce slightly different results if library versions differ.
 - This is an educational data-mining project. The recorded KNN evaluation indicates that further feature selection, class-imbalance handling, and model evaluation would be needed before using it as a predictive model.
 
